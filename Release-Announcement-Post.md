@@ -37,7 +37,7 @@ We are currently contacting the upstream for the possibility of transferring the
     xml --help
 
 
-### The graphical way
+#### The graphical way ####
 [![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/xmlstarlet)
 
 ### Related links ###
