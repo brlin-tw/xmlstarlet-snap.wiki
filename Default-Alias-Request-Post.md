@@ -1,4 +1,4 @@
-Dear @reviewers, I would like to request default aliases for the [`xmlstarlet`](https://snapcraft.io/xmlstarlet) snap.
+Dear @reviewers, I would like to request a default alias for the [`xmlstarlet`](https://snapcraft.io/xmlstarlet) snap.
 
 | Snap Run Command | Requested Alias |
 | :-: | :-: |
