@@ -12,6 +12,12 @@ I would like to announce a call of testing for the `xmlstarlet` snap.  [XMLStarl
     ## For accessing files under `/mnt` or `/media` ##
     sudo snap connect xmlstarlet:removable-media
 
+    # Launch the application #
+    xmlstarlet
+    snap run xmlstarlet # If you have another existing installation
+
+    xmlstarlet.xml # You can also run `xml` directly after running `sudo snap alias xmlstarlet.xml xml` to create a command alias
+
 ### The graphical way
 [![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/xmlstarlet)
 
