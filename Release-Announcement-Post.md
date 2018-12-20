@@ -6,36 +6,49 @@
 * [ ] [Ubuntu 正體中文站](https://www.ubuntu-tw.org)
 
 ## English ##
-After [time period of development] of development and testing, I am thrilled to announce that the unofficial packaging work of the [Project] has finally reached the release point.
+After a day of development and testing, I am thrilled to announce that the unofficial packaging work of the XMLStarlet Command Line XML Toolkit has finally reached the release point.
 
-<https://snapcraft.io/_snap_name_>
+<https://snapcraft.io/xmlstarlet>
 
-[Project] is a [Project Summary] developed by [Lead Developer] et. al., [insert introduction here].
+XMLStarlet Command Line XML Toolkit is a set of command line utilities (tools) which can be used to transform, query, validate, and edit XML documents developed by Mikhail Grushinskiy et. al., it can be used to, for example, removing unwanted XML nodes from an SVG image, and many other use cases.
 
-[The motivation for snapping the application].  [Additional information about the snap].
+The main motivation of snapping XMLStarlet Command Line XML Toolkit is that I've been using it in several of my development tools such as [Clean Filter for SVG](https://github.com/Lin-Buo-Ren/Clean-Filter-for-SVG) and [Clean Filter for XML](https://github.com/Lin-Buo-Ren/Clean-Filter-for-XML).  It is also a handy target for practicing `build-snaps`, which is a special variant of snaps that provides necessary development files for building snaps.  This snap currently ships xml(2.9.3) and xslt(1.1.28) libraries from Ubuntu 16.04, but may switch to a newer upstream release in the future.
 
-[Info about the upstreaming process].
+We are currently contacting the upstream for the possibility of transferring the work to them, however, a problem is that they host the code at SourceForge but not GitHub, the mirror feature on Launchpad may be helpful in this case.
 
-### How to Install ###
-```
-# Install Snap #
-sudo snap install _snap_name_
+### How to install ###
+#### In a terminal ####
+    # Install the snap package #
+    sudo snap install xmlstarlet
+    
+    # Connect the snap to optional security confinement interfaces #
+    ## For accessing files under `/mnt` or `/media` ##
+    sudo snap connect xmlstarlet:removable-media
+    
+    # Launch the application #
+    xmlstarlet --help
+    
+    ## If you have another existing XMLStarlet installation ##
+    snap run xmlstarlet --help
+    
+    xmlstarlet.xml --help
+    
+    ## After running `sudo snap alias xmlstarlet.xml xml` to create a command alias ##
+    xml --help
 
-# Connect the Snap to Optional Interfaces #
-## removable-media: For accessing files under `/media/*` and `/run/media/*`
-sudo snap connect _snap_name_:removable-media
 
-```
+### The graphical way
+[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/xmlstarlet)
 
-### Related Links ###
+### Related links ###
 * Packaging recipe source code  
-  <https://github.com/_repo_owner_id_/_repo_id_>
+  <https://github.com/Lin-Buo-Ren/xmlstarlet-snap>
 * Upstream project  
-  <https://example.com/upstream-project-url>
+  <http://xmlstar.sourceforge.net>
 
 ### Support ###
 Please refer our project's issue tracker  
-<https://github.com/_repo_owner_id_/_repo_id_/issues>
+<https://github.com/Lin-Buo-Ren/xmlstarlet-snap/issues>
 
 or create a new topic under the `snap` category in the Snapcraft Forums  
 <https://forum.snapcraft.io>
