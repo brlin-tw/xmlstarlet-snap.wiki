@@ -5,8 +5,7 @@ I would like to announce a call of testing for the `xmlstarlet` snap.  [XMLStarl
 
 ### In a terminal
     # Install the snap package #
-    sudo snap install --channel=beta xmlstarlet
-    #sudo snap install xmlstarlet
+    sudo snap install xmlstarlet
     
     # Connect the snap to optional security confinement interfaces #
     ## For accessing files under `/mnt` or `/media` ##
