@@ -1,11 +1,13 @@
 ## Maintainence Links ##
-* [ ] [Snapcraft Forums](https://forum.snapcraft.io)
+* [x] [Snapcraft Forums](https://forum.snapcraft.io/t/xmlstarlet-command-line-xml-toolkit/9088)
 * [ ] [PTT #Linux](http://term.ptt.cc)
 * [ ] [Ubuntu Forums](https://ubuntuforums.org)
 * [ ] [Ubuntu 正體中文社團](https://www.facebook.com/groups/ubuntu.zh.hant)
 * [ ] [Ubuntu 正體中文站](https://www.ubuntu-tw.org)
 
 ## English ##
+![Application Logo](https://cdn.staticaly.com/gh/Lin-Buo-Ren/xmlstarlet-snap/a8840e51/snap/gui/xmlstarlet.adapted.png)
+
 After a day of development and testing, I am thrilled to announce that the unofficial packaging work of the XMLStarlet Command Line XML Toolkit has finally reached the release point.
 
 <https://snapcraft.io/xmlstarlet>
