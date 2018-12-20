@@ -1,4 +1,4 @@
-I would like to announce a call of testing for the `xmlstarlet` snap.  XMLStarlet Command Line XML Toolkit is a set of command line utilities (tools) which can be used to transform, query, validate, and edit XML documents.
+I would like to announce a call of testing for the `xmlstarlet` snap.  [XMLStarlet Command Line XML Toolkit](http://xmlstar.sourceforge.net) is a set of command line utilities (tools) which can be used to transform, query, validate, and edit XML documents.
 
 ## How to install
 ([Don't have snapd installed?](https://snapcraft.io/docs/core/install))
