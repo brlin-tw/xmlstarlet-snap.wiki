@@ -6,7 +6,7 @@
 * [ ] [Ubuntu 正體中文站](https://www.ubuntu-tw.org)
 
 ## English ##
-![Application Logo](https://cdn.staticaly.com/gh/Lin-Buo-Ren/xmlstarlet-snap/a8840e51/snap/gui/xmlstarlet.adapted.png)
+![XMLStarlet Logo](https://cdn.staticaly.com/gh/Lin-Buo-Ren/xmlstarlet-snap/a8840e51/snap/gui/xmlstarlet.adapted.png)
 
 After a day of development and testing, I am thrilled to announce that the unofficial packaging work of the XMLStarlet Command Line XML Toolkit has finally reached the release point.
 
